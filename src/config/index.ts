@@ -8,9 +8,10 @@ export const SITE_CONFIG: SiteConfig = {
   lang: "pl",
   siteLogo: "/black.png",
   navLinks: [
-    { text: "In English🇬🇧", href: "index_english"},
+    { text: "In English", flag: "/gb.svg", href: "index_english"},
     { text: "Doświadczenie", href: "#experience" },
     { text: "Projekty & Certyfikaty", href: "#projects" },
+    { text: "Korepetycje", href: "korepetycje" },
     { text: "O mnie", href: "#about" },
   ],
   socialLinks: [

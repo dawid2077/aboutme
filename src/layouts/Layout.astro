@@ -6,7 +6,7 @@ import Footer from "@components/Footer.astro";
 import SpeedInsights from "@vercel/speed-insights/astro";
 
 const {
-  title,
+  title: siteTitle,
   description,
   siteLogo,
   navLinks,
@@ -16,6 +16,15 @@ const {
   socialImage,
   canonicalURL = new URL(Astro.url.pathname, Astro.site).href,
 } = SITE_CONFIG;
+
+const { title = siteTitle } = Astro.props;
+// Section anchors exist only on the home page, so subpages need the "/" prefix.
+const links =
+  Astro.url.pathname === "/"
+    ? navLinks
+    : navLinks.map((l) =>
+        l.href.startsWith("#") ? { ...l, href: `/${l.href}` } : l,
+      );
 
 const ogImgUrl = canonicalURL + socialImage;
 ---
@@ -47,7 +56,7 @@ const ogImgUrl = canonicalURL + socialImage;
   </head>
   <body class="bg-black font-sans">
     <SpeedInsights />
-    <Header siteLogo={siteLogo} navLinks={navLinks} />
+    <Header siteLogo={siteLogo} navLinks={links} />
     <main class="mx-auto max-w-3xl px-5">
       <slot />
     </main>

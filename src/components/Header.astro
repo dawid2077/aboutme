@@ -45,6 +45,9 @@ const { siteLogo, navLinks } = Astro.props;
               href={link.href}
             >
               {link.text}
+              {link.flag && (
+                <img class="ml-1.5 inline h-3 w-auto" src={link.flag} alt="" />
+              )}
             </a>
           </li>
         ))
