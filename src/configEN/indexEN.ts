@@ -30,7 +30,7 @@ export const SITE_CONTENT: SiteContent = {
     specialty: "DevOps & Python Developer",
     summary:
       "Aspiring DevOps Engineer and Python Developer with a passion for learning everything related to IT. I specialize in programming, containerization, managing systems and the cloud.",
-    email: "dawidmot78@gmail.com",
+    email: "dawid.m.motloch@gmail.com",
   },
   experience: [
     {

@@ -31,7 +31,7 @@ export const SITE_CONTENT: SiteContent = {
     specialty: "DevOps & Python Developer",
     summary:
     "Aspirujący Inżynier DevOps i Python Developer z pasją do nauki wszystkiego związanego z informatyką. Specjalizuję się w programowaniu, konteneryzacji oraz zarządzaniu systemami i chmurą.",
-    email: "dawidmot78@gmail.com",
+    email: "dawid.m.motloch@gmail.com",
   },
   experience: [
     {
